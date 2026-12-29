@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>194.55.238.44</string>
+				</array>
+				<key>ServerURL</key>
+				<string>https://194.55.238.44/dns-query</string>
+				<key>SupplementalMatchDomains</key>
+				<array>
+					<string>teplo-doma.duckdns.org</string>
+				</array>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>Для своих: связь</string>
+			<key>PayloadIdentifier</key>
+			<string>app.dlyasvoih.dns.settings</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>05E2D652-49CA-566D-AAFA-66A3AF20AF49</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Помогает Element X находить семейный сервер. Остальной интернет не меняется.</string>
+	<key>PayloadDisplayName</key>
+	<string>Для своих: связь</string>
+	<key>PayloadIdentifier</key>
+	<string>app.dlyasvoih.dns</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>1539D48D-FFEA-5607-9A51-7AC2E04962A5</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
